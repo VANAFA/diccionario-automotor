@@ -32,6 +32,9 @@ Un sedán estirado hacia atrás: el techo sigue hasta el final y el baúl se une
 #CUV/Crossover
 Parece una SUV pero está hecha sobre la base de un auto común (monocasco), más alta y sin vocación real de todoterreno.
 
+##Fastback
+Un crossover con el techo que baja en una sola línea continua hasta la cola, sin el escalón que marca el baúl.
+
 #SUV
 Vehículo alto, pensado para ir fuera del asfalto, tradicionalmente sobre chasis y con 4x4.
 
@@ -47,5 +50,5 @@ Monovolumen alto y largo pensado para llevar mucha gente, normalmente con tres f
 ##Minivan Compacta
 Una minivan del tamaño de un auto mediano, normalmente de dos filas.
 
-#Fastback
-El techo baja en una sola línea continua hasta la cola, sin el escalón que marca el baúl.
+#Fúnebre
+Auto alargado para llevar el cajón: adelante la cabina y atrás un compartimento largo, cerrado y con vidrios.
