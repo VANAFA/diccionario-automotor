@@ -84,3 +84,15 @@ img[corolla-funebre.webp]
 >Toyota Corolla fúnebre
 
 Auto alargado para llevar el cajón: adelante la cabina y atrás un compartimento largo, cerrado y con vidrios.
+
+#Coupé
+Auto de dos puertas con techo fijo, más bajo y con una línea más deportiva que el sedán; atrás, si hay asientos, son chicos.
+
+#Descapotable
+Auto al que se le puede sacar o plegar el techo, de lona o rígido, para andar a cielo abierto.
+
+#Deportivo
+Auto hecho para andar rápido y doblar bien: bajo, liviano, con motor potente, y casi siempre con dos asientos o dos más dos.
+
+#Superdeportivo
+Un deportivo llevado al extremo: muchísima potencia, prestaciones de pista y precio de pocas unidades.
