@@ -25,7 +25,8 @@ const rutaImagen = f => (f.includes('/') ? f : CARPETA_IMAGENES + f);
 function convertir(md) {
   const lineas = md.replace(/<!--[\s\S]*?-->/g, '').split(/\r?\n/);
   const html = [];
-  let parrafo = [];
+  let parrafo = [], enSubtipo = false;
+  const cerrarSubtipo = () => { if (enSubtipo) html.push('</div>'); enSubtipo = false; };
   const cerrarParrafo = () => {
     if (parrafo.length) html.push('<p>' + parrafo.map(enLinea).join(' ') + '</p>');
     parrafo = [];
@@ -39,8 +40,10 @@ function convertir(md) {
     if ((m = l.match(/^(#{1,2})\s*(.+)$/))) {           // #Tipo / ##Subtipo
       cerrarParrafo();
       const nivel = m[1].length, titulo = m[2].trim();
+      cerrarSubtipo();
       if (nivel === 1 && html.length) html.push('</section>');
       if (nivel === 1) html.push('<section>');
+      if (nivel === 2) { html.push('<div class="subtipo">'); enSubtipo = true; }
       html.push(`<h${nivel + 1}>${enLinea(titulo)}</h${nivel + 1}>`);
       continue;
     }
@@ -65,6 +68,7 @@ function convertir(md) {
     parrafo.push(l);
   }
   cerrarParrafo();
+  cerrarSubtipo();
   if (html.length) html.push('</section>');
   return html.join('\n');
 }

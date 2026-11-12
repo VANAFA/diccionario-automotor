@@ -8,13 +8,14 @@
   --borde-foto: #c8ccd1;
   --fondo-foto: #f8f9fa;
   --link: #3366cc;
+  --aqua: #2b7a80;      /* aqua industrial: verde agua apagado, tirando a gris */
   --serif: "Linux Libertine", "Georgia", "Times", "Source Serif Pro", serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Lato, "Helvetica", "Arial", sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --fondo: #101418; --texto: #eaecf0; --suave: #a2a9b1; --linea: #54595d;
-    --borde-foto: #54595d; --fondo-foto: #202122; --link: #88a3e8;
+    --borde-foto: #54595d; --fondo-foto: #202122; --link: #88a3e8; --aqua: #6cc3c9;
   }
 }
 
@@ -40,6 +41,10 @@ h1, h2 {
 h1 { margin: 0 0 4px; font-size: 1.8em; padding-bottom: 2px; }
 h2 { margin: 1em 0 0.25em; font-size: 1.5em; padding-bottom: 0; }
 h3 { margin: 0.3em 0 0; padding-top: 0.5em; font-size: 1.2em; font-weight: bold; line-height: 1.6; }
+h1, h2, h3 { color: var(--aqua); }
+
+/* Subtipo (##): título y texto con sangría */
+.subtipo { display: flow-root; margin-left: 2em; }
 
 section { display: flow-root; } /* que las fotos flotantes no se metan en el tipo siguiente */
 p { margin: 0.5em 0; }
@@ -64,5 +69,6 @@ blockquote { margin: 1em 0; padding: 0 1.6em; border-left: 4px solid var(--borde
 /* Celular: letra un poco más grande y fotos a todo el ancho, como en Wikipedia móvil */
 @media (max-width: 600px) {
   body { font-size: 1rem; }
+  .subtipo { margin-left: 1em; }
   figure { float: none; width: auto; margin: 1em 0; }
 }
