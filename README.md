@@ -23,7 +23,7 @@ Cada tipo tiene su link directo, ej. `autos.nallib.ar/#hothatch`.
 ## Ver los cambios en la compu
 
 ```bash
-./serve.sh        # y abrí http://localhost:8000
+./serve.sh        # y abrí http://localhost:8010
 ```
 
 (Abrir `index.html` con doble click no anda: el navegador no deja leer el `.md` así.)
