@@ -18,8 +18,6 @@ img[gol-trend.jpg]        ← imagen guardada en imagenes/
 También funciona la imagen en formato markdown estándar: `![texto](gol-trend.jpg)`.
 `**negrita**` y `*cursiva*` andan dentro del texto. Lo que esté entre `<!--` y `-->` no se muestra.
 
-Cada tipo tiene su link directo, ej. `autos.nallib.ar/#hothatch`.
-
 ## Ver los cambios en la compu
 
 ```bash

@@ -9,7 +9,6 @@
 <body>
 <header>
   <h1>Mi diccionario automotor</h1>
-  <nav id="indice"></nav>
 </header>
 <main id="contenido"><p class="aviso">Cargando…</p></main>
 
@@ -21,13 +20,11 @@ const escapar = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g
 const enLinea = s => escapar(s)
   .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
   .replace(/\*(.+?)\*/g, '<em>$1</em>');
-const ancla = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
-  .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const rutaImagen = f => (f.includes('/') ? f : CARPETA_IMAGENES + f);
 
 function convertir(md) {
   const lineas = md.replace(/<!--[\s\S]*?-->/g, '').split(/\r?\n/);
-  const html = [], indice = [];
+  const html = [];
   let parrafo = [];
   const cerrarParrafo = () => {
     if (parrafo.length) html.push('<p>' + parrafo.map(enLinea).join(' ') + '</p>');
@@ -41,11 +38,10 @@ function convertir(md) {
 
     if ((m = l.match(/^(#{1,2})\s*(.+)$/))) {           // #Tipo / ##Subtipo
       cerrarParrafo();
-      const nivel = m[1].length, titulo = m[2].trim(), id = ancla(titulo);
+      const nivel = m[1].length, titulo = m[2].trim();
       if (nivel === 1 && html.length) html.push('</section>');
       if (nivel === 1) html.push('<section>');
-      html.push(`<h${nivel + 1} id="${id}">${enLinea(titulo)}</h${nivel + 1}>`);
-      indice.push({ nivel, titulo, id });
+      html.push(`<h${nivel + 1}>${enLinea(titulo)}</h${nivel + 1}>`);
       continue;
     }
 
@@ -70,7 +66,7 @@ function convertir(md) {
   }
   cerrarParrafo();
   if (html.length) html.push('</section>');
-  return { html: html.join('\n'), indice };
+  return html.join('\n');
 }
 
 // Si una imagen no está en imagenes/, mostrar un aviso en su lugar.
@@ -85,11 +81,7 @@ document.addEventListener('error', e => {
 fetch('diccionario.md', { cache: 'no-cache' })
   .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
   .then(md => {
-    const { html, indice } = convertir(md);
-    document.getElementById('contenido').innerHTML = html;
-    document.getElementById('indice').innerHTML = indice
-      .map(e => `<a href="#${e.id}" class="${e.nivel === 2 ? 'sub' : ''}">${enLinea(e.titulo)}</a>`).join('');
-    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    document.getElementById('contenido').innerHTML = convertir(md);
   })
   .catch(() => {
     document.getElementById('contenido').innerHTML =
