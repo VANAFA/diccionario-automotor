@@ -18,6 +18,12 @@ img[gol-trend.jpg]        ← imagen guardada en imagenes/
 También funciona la imagen en formato markdown estándar: `![texto](gol-trend.jpg)`.
 `**negrita**` y `*cursiva*` andan dentro del texto. Lo que esté entre `<!--` y `-->` no se muestra.
 
+## Fotos nuevas
+
+Poné la foto (jpg, png, avif, lo que sea) en `originales/` y corré `./fotos.sh`: deja en `imagenes/`
+una versión `.webp` liviana con el mismo nombre en minúsculas. Después la usás con `img[nombre.webp]`.
+`originales/` no se sube a GitHub.
+
 ## Ver los cambios en la compu
 
 ```bash

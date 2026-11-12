@@ -4,51 +4,83 @@
   #Tipo            → un tipo de auto (título grande)
   ##Subtipo        → un subtipo, va debajo del tipo anterior
   texto            → la definición; dejá una línea en blanco para separar párrafos
-  img[foto.jpg]    → una imagen guardada en la carpeta imagenes/
-                     (también vale el formato markdown: ![texto](foto.jpg))
+  img[foto.webp]   → una imagen guardada en la carpeta imagenes/
+                     (también vale el formato markdown: ![texto](foto.webp))
   >Modelo          → pie de la imagen, en la línea siguiente a img[...]
   **negrita**  *cursiva*
 
+  Las fotos nuevas van en originales/ y se pasan a .webp (ver README).
   Lo que está entre estas marcas de comentario no se muestra.
 -->
 
 #Hatchback
+img[polo.webp]
+>Volkswagen Polo
+
 Auto compacto con portón trasero que abre junto con la luneta: el baúl y el habitáculo son un solo espacio.
 
-<!-- Ejemplo de imagen: guardá la foto en imagenes/ y descomentá estas dos líneas
-img[hatchback.jpg]
->Volkswagen Gol Trend
--->
-
 ##HotHatch
+img[yaris-gr-hothatch.webp]
+>Toyota GR Yaris
+
 Un hatchback chico con motor y suspensión de auto deportivo.
 
 #Sedán
+img[logan-sedan.webp]
+>Renault Logan
+
 Tres volúmenes bien separados: motor, habitáculo y baúl, con el baúl cerrado y separado del habitáculo.
 
 #Rural/Wagon
+img[allroad-wagon.webp]
+>Audi allroad
+
 Un sedán estirado hacia atrás: el techo sigue hasta el final y el baúl se une con el habitáculo.
 
 #CUV/Crossover
+img[corollacross-cuv.webp]
+>Toyota Corolla Cross
+
 Parece una SUV pero está hecha sobre la base de un auto común (monocasco), más alta y sin vocación real de todoterreno.
 
 ##Fastback
+img[fiatfastback-fastback.webp]
+>Fiat Fastback
+
 Un crossover con el techo que baja en una sola línea continua hasta la cola, sin el escalón que marca el baúl.
 
 #SUV
+img[sw4-suv.webp]
+>Toyota SW4
+
 Vehículo alto, pensado para ir fuera del asfalto, tradicionalmente sobre chasis y con 4x4.
 
 #Pick Up
+img[hylux-pickup.webp]
+>Toyota Hilux
+
 Cabina adelante y caja de carga abierta atrás.
 
 #UTV/Utilitario
+img[saveiro-utv.webp]
+>Volkswagen Saveiro
+
 Vehículo de trabajo para llevar carga, con poco o nada de lugar para pasajeros atrás.
 
 #Minivan
+img[sharan-minivan.webp]
+>Volkswagen Sharan
+
 Monovolumen alto y largo pensado para llevar mucha gente, normalmente con tres filas de asientos.
 
 ##Minivan Compacta
+img[suran-minivancompacta.webp]
+>Volkswagen Suran
+
 Una minivan del tamaño de un auto mediano, normalmente de dos filas.
 
 #Fúnebre
+img[corolla-funebre.webp]
+>Toyota Corolla fúnebre
+
 Auto alargado para llevar el cajón: adelante la cabina y atrás un compartimento largo, cerrado y con vidrios.
