@@ -96,3 +96,9 @@ Auto hecho para andar rápido y doblar bien: bajo, liviano, con motor potente, y
 
 #Superdeportivo
 Un deportivo llevado al extremo: muchísima potencia, prestaciones de pista y precio de pocas unidades.
+
+#Compacto
+Auto chico, pensado para la ciudad: fácil de estacionar, que gasta poco, con lugar justo para cuatro o cinco personas.
+
+#Limusina
+Auto de lujo estirado, con la parte de atrás alargada para que los pasajeros viajen como en un living, separados del chofer.
